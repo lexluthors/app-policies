@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>浮记 FloatNote 隐私政策 / Privacy Policy</title>
+  <meta name="description" content="浮记 FloatNote 隐私政策：语音与笔记主要在设备本地处理；可选登录和订阅会处理邮箱、设备标识哈希与购买凭证。 Privacy Policy for FloatNote.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1e;
+      --muted: #6b6b74;
+      --accent: #5b6cff;
+      --card: #f5f6f8;
+      --border: #e4e5e9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0e10;
+        --text: #e8e8ec;
+        --muted: #9a9aa4;
+        --accent: #8b9bff;
+        --card: #1a1a1d;
+        --border: #2a2a2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+    h1 { font-size: 1.75rem; margin: 0 0 4px; }
+    .meta { color: var(--muted); font-size: .9rem; margin-bottom: 32px; }
+    .lang-nav {
+      display: flex; gap: 12px; margin-bottom: 36px;
+      position: sticky; top: 0; background: var(--bg); padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .lang-nav a {
+      color: var(--accent); text-decoration: none; font-weight: 600; font-size: .95rem;
+      padding: 4px 14px; border: 1px solid var(--border); border-radius: 999px;
+    }
+    h2 { font-size: 1.15rem; margin: 36px 0 10px; }
+    ul { padding-left: 1.3em; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin: 14px 0;
+    }
+    .divider { border: 0; border-top: 2px solid var(--border); margin: 56px 0; }
+    strong { color: var(--accent); }
+    a { color: var(--accent); }
+    footer { color: var(--muted); font-size: .85rem; margin-top: 56px; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>浮记 FloatNote 隐私政策</h1>
+  <p class="meta">生效日期 / Effective Date：2026 年 11 月 29 日</p>
+
+  <nav class="lang-nav">
+    <a href="#zh">中文</a>
+    <a href="#en">English</a>
+  </nav>
+
+  <section id="zh">
+    <h2>1. 概述</h2>
+    <p>「浮记 FloatNote」（下称「本应用」）是一款离线语音便签应用，包名为 <code>com.floatnote.floatnote</code>。本应用的核心语音识别、笔记保存和剪贴板功能默认在你的设备本地完成。</p>
+    <p>只有在你<strong>主动登录账号</strong>或<strong>购买/恢复订阅</strong>时，本应用才会与开发者服务端进行必要通信。我们不会为了广告、画像或统计目的追踪你的日常使用。</p>
+
+    <h2>2. 本地处理与本地存储</h2>
+    <div class="card">
+      以下内容默认仅存储或处理于你的设备本地，<strong>不会被上传到开发者服务器</strong>：
+      <ul>
+        <li>你说话时录制的麦克风音频；</li>
+        <li>离线语音识别产生的识别结果和历史笔记；</li>
+        <li>语言、自动复制等应用偏好设置；</li>
+        <li>本地订阅状态、试用状态和免费额度计数。</li>
+      </ul>
+      音频不会作为录音文件长期保存，也不会上传到云端。卸载本应用或清除应用数据后，本地笔记和偏好将被删除。
+    </div>
+
+    <h2>3. 我们会处理哪些信息</h2>
+    <p>为了防止卸载重置试用/免费额度、验证订阅、以及在你登录后跨设备恢复会员，本应用会在以下场景处理有限信息：</p>
+    <ul>
+      <li><strong>设备标识哈希：</strong>启动时会生成设备标识的哈希值并发送到服务端，用于识别设备权益状态，防止重复领取试用或绕过免费额度；</li>
+      <li><strong>邮箱地址（可选登录时）：</strong>你使用邮箱验证码登录时，邮箱会发送到服务端用于发送验证码、创建或登录账号，并把会员权益绑定到该账号；</li>
+      <li><strong>登录令牌：</strong>登录成功后会在本地保存登录令牌，用于后续账号请求；你退出登录后会清除本地令牌；</li>
+      <li><strong>购买凭证（购买或恢复订阅时）：</strong>Google Play 返回的购买 token 会发送到服务端，由服务端校验订阅有效性并开通会员；</li>
+      <li><strong>必要的请求信息：</strong>平台类型、应用包名、设备标识等请求参数，用于区分应用和设备。</li>
+    </ul>
+
+    <h2>4. 系统权限</h2>
+    <ul>
+      <li><strong>麦克风：</strong>用于录制语音并在本地转文字。未录音时不会持续使用麦克风；</li>
+      <li><strong>显示在其他应用上层：</strong>用于在桌面或其他应用上方显示悬浮球，是本应用的核心功能；</li>
+      <li><strong>通知：</strong>用于显示前台服务通知，提示悬浮球正在运行；</li>
+      <li>这些权限仅用于本应用核心功能，不用于广告追踪或用户画像。</li>
+    </ul>
+
+    <h2>5. 第三方服务</h2>
+    <p>本应用不包含广告 SDK、第三方统计 SDK 或行为分析 SDK。通过 Google Play 购买订阅时，交易和支付由 Google Play 及其支付服务处理；本应用只接收购买凭证用于校验权益。</p>
+
+    <h2>6. 账号与数据删除</h2>
+    <p>你可以随时退出登录，退出后只会清除本设备上的登录状态。如果你希望删除服务端账号及关联数据，请通过以下任一方式提出删除请求：</p>
+    <ul>
+      <li>发送邮件至 <a href="mailto:594134383@qq.com">594134383@qq.com</a>，邮件标题注明「FloatNote 账号删除」；</li>
+      <li>在 <a href="https://github.com/lexluthors/floatnote-privacy/issues" target="_blank" rel="noopener">本仓库提交 Issue</a>，说明需要删除的账号邮箱。</li>
+    </ul>
+    <p>删除服务端账号不会自动取消你在 Google Play 的订阅；如需停止订阅，请在 Google Play 的订阅管理页面取消。本地笔记可通过清除应用数据或卸载应用删除。</p>
+
+    <h2>7. 数据安全</h2>
+    <p>本应用与服务端的通信使用 HTTPS。本地语音和笔记默认不上传；可选账号与订阅数据仅用于权益校验和账号同步。没有任何系统能够做到绝对安全，但我们会采取合理措施保护信息。</p>
+
+    <h2>8. 儿童隐私</h2>
+    <p>本应用不面向 13 岁以下儿童提供服务，也不会故意收集儿童个人信息。如果你认为我们意外收集了儿童信息，请通过下方联系方式联系我们删除。</p>
+
+    <h2>9. 政策变更</h2>
+    <p>如本政策发生重大变更，我们会在本页面更新并注明新的生效日期；继续使用本应用即表示你接受更新后的政策。</p>
+
+    <h2>10. 联系我们</h2>
+    <p>如对本政策有任何疑问、建议或删除请求，请发送邮件至 <a href="mailto:594134383@qq.com">594134383@qq.com</a>，或访问 <a href="support.html">技术支持页面</a>。</p>
+  </section>
+
+  <hr class="divider">
+
+  <section id="en" lang="en">
+    <h2>1. Overview</h2>
+    <p>"FloatNote" (the "App") is an offline voice note app with package name <code>com.floatnote.floatnote</code>. By default, speech recognition, note storage, and clipboard actions are performed locally on your device.</p>
+    <p>The App communicates with a developer-operated server only when you <strong>sign in</strong> or when you <strong>purchase or restore a subscription</strong>. We do not track your usage for advertising, profiling, or analytics.</p>
+
+    <h2>2. Local Processing and Local Storage</h2>
+    <div class="card">
+      The following data is processed or stored <strong>only on your device</strong> and is not uploaded to our server by default:
+      <ul>
+        <li>Microphone audio captured while recording;</li>
+        <li>Recognition results and note history generated by offline speech recognition;</li>
+        <li>App preferences such as language and auto-copy settings;</li>
+        <li>Local subscription, trial, and free-quota status.</li>
+      </ul>
+      Audio is not retained as a permanent recording file and is not uploaded to the cloud. Uninstalling the App or clearing its data removes local notes and preferences.
+    </div>
+
+    <h2>3. Information We Process</h2>
+    <p>To prevent trial/free-quota reset after reinstallation, verify subscriptions, and restore membership across devices after sign-in, the App processes limited information in the following cases:</p>
+    <ul>
+      <li><strong>Hashed device identifier:</strong> A hashed device identifier is sent on launch to determine device entitlement status and prevent repeated trial claims or quota bypass;</li>
+      <li><strong>Email address (optional sign-in):</strong> When you sign in with an email verification code, your email is sent to send the code, create or access your account, and link membership to that account;</li>
+      <li><strong>Sign-in token:</strong> A sign-in token is stored locally for later account requests and is cleared when you sign out;</li>
+      <li><strong>Purchase credential (purchase or restore):</strong> A Google Play purchase token is sent to the server to verify subscription validity and activate membership;</li>
+      <li><strong>Request metadata:</strong> Platform, package name, and device-related parameters needed to identify the app and device.</li>
+    </ul>
+
+    <h2>4. System Permissions</h2>
+    <ul>
+      <li><strong>Microphone:</strong> Used to capture speech and transcribe it locally. The microphone is not continuously used when you are not recording;</li>
+      <li><strong>Display over other apps:</strong> Used to show the floating bubble over the home screen and other apps; this is a core feature;</li>
+      <li><strong>Notifications:</strong> Used for the foreground-service notification while the floating bubble is running;</li>
+      <li>These permissions are used only for core functionality, not for advertising tracking or user profiling.</li>
+    </ul>
+
+    <h2>5. Third-Party Services</h2>
+    <p>The App does not include advertising SDKs, third-party analytics SDKs, or behavioral tracking SDKs. When you purchase a subscription through Google Play, the transaction and payment are handled by Google Play and its payment services; the App receives only a purchase credential for entitlement verification.</p>
+
+    <h2>6. Account and Data Deletion</h2>
+    <p>You can sign out at any time; signing out only clears the sign-in state on the current device. To delete your server-side account and associated data, please submit a deletion request through either method below:</p>
+    <ul>
+      <li>Email <a href="mailto:594134383@qq.com">594134383@qq.com</a> with the subject "FloatNote account deletion";</li>
+      <li>Open an <a href="https://github.com/lexluthors/floatnote-privacy/issues" target="_blank" rel="noopener">issue in this repository</a> and include the account email to delete.</li>
+    </ul>
+    <p>Deleting your server-side account does not automatically cancel your Google Play subscription. To stop billing, cancel the subscription in Google Play's subscription management page. Local notes can be removed by clearing app data or uninstalling the App.</p>
+
+    <h2>7. Data Security</h2>
+    <p>Communication between the App and our server uses HTTPS. Local audio and notes are not uploaded by default; optional account and subscription data are used only for entitlement verification and account synchronization. No system is perfectly secure, but we take reasonable measures to protect your information.</p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>The App is not directed to children under 13, and we do not knowingly collect personal information from children. If you believe we have accidentally collected information from a child, please contact us using the details below and we will delete it.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>If we make material changes to this policy, we will update this page with a new effective date. Continued use of the App after changes means you accept the updated policy.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have questions, suggestions, or deletion requests, email <a href="mailto:594134383@qq.com">594134383@qq.com</a> or visit the <a href="support.html">support page</a>.</p>
+  </section>
+
+  <footer>FloatNote · Privacy Policy · 2026</footer>
+</div>
+</body>
+</html>

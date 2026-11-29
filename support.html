@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>浮记 FloatNote - 技术支持 / Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    background: #f5f5f7; color: #1d1d1f; line-height: 1.7; padding: 2rem 1rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f5f5f7; }
+    .card { background: #1c1c1e !important; }
+    h2 { border-color: #38383a !important; }
+    a { color: #64d2ff !important; }
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.7rem; margin-bottom: .3rem; }
+  .sub { opacity: .6; margin-bottom: 1.8rem; font-size: .95rem; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 1.4rem 1.5rem;
+    margin-bottom: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  h2 { font-size: 1.1rem; margin-bottom: .8rem; padding-bottom: .5rem;
+       border-bottom: 1px solid #e5e5ea; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .6rem; }
+  a { color: #0071e3; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .lang { opacity: .55; font-size: .85rem; margin-top: .3rem; }
+  footer { text-align: center; opacity: .45; font-size: .8rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>浮记 FloatNote</h1>
+  <p class="sub">技术支持、数据删除与常见问题 · Support &amp; Data Deletion &amp; FAQ</p>
+
+  <div class="card">
+    <h2 id="deletion">🗂️ 账号删除 / Account Deletion</h2>
+    <p>
+      如需删除你的 FloatNote 服务端账号及关联数据，请发送邮件至
+      <a href="mailto:594134383@qq.com">594134383@qq.com</a>，邮件标题填写「FloatNote 账号删除」，并在正文中提供需要删除的账号邮箱。<br>
+      <span class="lang">To delete your FloatNote account and associated server data, email <a href="mailto:594134383@qq.com">594134383@qq.com</a> with subject "FloatNote account deletion" and include the account email in the body.</span>
+    </p>
+    <p>
+      你也可以在 <a href="https://github.com/lexluthors/floatnote-privacy/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交删除请求。<br>
+      <span class="lang">You may also open a deletion request in <a href="https://github.com/lexluthors/floatnote-privacy/issues" target="_blank" rel="noopener">GitHub Issues</a>.</span>
+    </p>
+    <p>
+      删除服务端账号不会自动取消 Google Play 订阅；如需停止续订，请在 Google Play 的订阅管理中取消。本地笔记可通过清除应用数据或卸载应用删除。<br>
+      <span class="lang">Deleting your server-side account does not cancel your Google Play subscription. Cancel renewal in Google Play subscription management. Local notes can be removed by clearing app data or uninstalling the app.</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>📮 联系我们 / Contact</h2>
+    <p>
+      邮箱：<a href="mailto:594134383@qq.com">594134383@qq.com</a><br>
+      GitHub：<a href="https://github.com/lexluthors/floatnote-privacy/issues" target="_blank" rel="noopener">github.com/lexluthors/floatnote-privacy/issues</a><br>
+      隐私政策：<a href="index.html">Privacy Policy / 隐私政策</a>
+    </p>
+    <p class="lang">For support, email us or open an issue on GitHub. Include your device model and OS version when possible.</p>
+  </div>
+
+  <div class="card">
+    <h2>❓ 常见问题 / FAQ</h2>
+    <ul>
+      <li><b>语音会上云吗？</b> 不会。语音识别默认在设备本地完成，音频不上传。<br>
+          <span class="lang">No. Speech recognition runs locally by default and audio is not uploaded.</span></li>
+      <li><b>笔记会上传吗？</b> 不会。笔记默认保存在设备本地，除非你主动复制到其他应用。<br>
+          <span class="lang">No. Notes are stored locally by default unless you copy them to another app.</span></li>
+      <li><b>为什么需要登录？</b> 登录是可选的，用于把会员权益绑定到邮箱，方便换设备恢复。<br>
+          <span class="lang">Sign-in is optional and is used to link membership to your email for restoring access on another device.</span></li>
+      <li><b>订阅后在哪里取消？</b> 在 Google Play 的订阅管理页面取消。<br>
+          <span class="lang">Cancel your subscription in Google Play subscription management.</span></li>
+    </ul>
+  </div>
+
+  <footer>FloatNote © 2026 · <a href="index.html">Privacy Policy / 隐私政策</a></footer>
+</div>
+</body>
+</html>

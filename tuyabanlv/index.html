@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>涂鸦伴侣 DoodleMate 隐私政策 / Privacy Policy</title>
+  <meta name="description" content="涂鸦伴侣 DoodleMate 隐私政策：说明账号、配对、画作同步与桌面小组件相关信息的收集、使用与保护方式。 Privacy Policy for DoodleMate.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1e;
+      --muted: #6b6b74;
+      --accent: #5b6cff;
+      --card: #f5f6f8;
+      --border: #e4e5e9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0e10;
+        --text: #e8e8ec;
+        --muted: #9a9aa4;
+        --accent: #8b9bff;
+        --card: #1a1a1d;
+        --border: #2a2a2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+    h1 { font-size: 1.75rem; margin: 0 0 4px; }
+    .meta { color: var(--muted); font-size: .9rem; margin-bottom: 32px; }
+    .lang-nav {
+      display: flex; gap: 12px; margin-bottom: 36px;
+      position: sticky; top: 0; background: var(--bg); padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .lang-nav a {
+      color: var(--accent); text-decoration: none; font-weight: 600; font-size: .95rem;
+      padding: 4px 14px; border: 1px solid var(--border); border-radius: 999px;
+    }
+    h2 { font-size: 1.15rem; margin: 36px 0 10px; }
+    ul { padding-left: 1.3em; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin: 14px 0;
+    }
+    .divider { border: 0; border-top: 2px solid var(--border); margin: 56px 0; }
+    strong { color: var(--accent); }
+    a { color: var(--accent); }
+    footer { color: var(--muted); font-size: .85rem; margin-top: 56px; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>涂鸦伴侣 DoodleMate 隐私政策</h1>
+  <p class="meta">生效日期 / Effective Date：2026 年 12 月 19 日</p>
+
+  <nav class="lang-nav">
+    <a href="#zh">中文</a>
+    <a href="#en">English</a>
+    <a href="terms.html">用户协议 / Terms</a>
+    <a href="support.html">支持 / Support</a>
+  </nav>
+
+  <section id="zh">
+    <h2>1. 概述</h2>
+    <p>「涂鸦伴侣 DoodleMate」（下称「本应用」）是一款情侣 / 伴侣之间隔空传画、并通过桌面小组件展示彼此画作的应用，应用包名为 <code>com.tuliang.tuyabanlv</code>。我们非常重视你的隐私，本政策说明我们如何收集、使用、存储和保护你的信息。本应用不包含广告 SDK、第三方统计或行为分析 SDK。</p>
+
+    <h2>2. 我们收集的信息</h2>
+    <div class="card">
+      我们仅收集为提供核心功能所必需的信息：
+      <ul>
+        <li><strong>账号信息：</strong>注册时你提供的用户名或邮箱地址、昵称，以及经不可逆哈希处理的密码（我们无法看到明文密码）；</li>
+        <li><strong>配对信息：</strong>你生成或输入的邀请码，以及你与另一半的绑定关系；</li>
+        <li><strong>画作内容：</strong>你在应用内创作并发送的涂鸦图片（PNG），以及你主动选择并裁剪后插入画板的图片，同时记录图片尺寸、创建时间等必要元数据。画作存储在开发者服务器，仅你和已绑定的另一半可通过鉴权接口访问；</li>
+        <li><strong>登录令牌：</strong>登录成功后保存在设备本地的登录凭证，用于保持登录状态；退出登录后会被清除；</li>
+        <li><strong>桌面小组件数据：</strong>为在桌面小组件展示对方发来的画作，应用和小组件会调用同步接口获取配对状态和画作图片，图片会缓存在设备本地 / App Group 共享容器中；</li>
+        <li><strong>访问日志：</strong>为保障服务安全与稳定，服务器可能记录必要的访问日志（如 IP 地址、请求时间、请求路径、User-Agent），仅用于安全防护与故障排查，不用于广告或用户画像。</li>
+      </ul>
+    </div>
+
+    <h2>3. 系统权限</h2>
+    <ul>
+      <li><strong>网络：</strong>用于账号登录、配对、画作上传下载与小组件同步；</li>
+      <li><strong>照片 / 相册：</strong>仅在你主动点击「插入图片」时用于选择图片，不会扫描或批量上传你的相册；</li>
+      <li><strong>开机启动（Android）：</strong>用于重启后恢复桌面小组件的周期刷新（约 15 分钟一次）；</li>
+      <li>所有权限仅用于实现应用核心功能。</li>
+    </ul>
+
+    <h2>4. 信息的使用与共享</h2>
+    <p>我们仅在提供以下服务所必需的范围内使用上述信息：账号注册与登录、配对绑定、画作上传与同步、桌面小组件展示、服务安全保障。你的画作仅对你和已绑定的另一半可见。除法律法规要求或为保护服务安全所必需外，我们不会向任何第三方出售、出租或披露你的个人信息。</p>
+
+    <h2>5. 数据存储与保留</h2>
+    <p>账号信息和画作存储在位于云端的开发者服务器上，并通过 HTTPS 传输。账号信息与画作会在你使用服务期间保留，直至你删除账号或申请删除。本地缓存、登录令牌和小组件数据保存在你的设备上；退出登录或卸载应用时会清除本地登录状态、缓存和小组件画作。</p>
+
+    <h2>6. 账号与数据删除</h2>
+    <p>你可以随时在设置中退出登录。如需删除账号及全部服务端数据（账号信息、配对关系、画作文件），请通过以下任一方式提出删除请求：</p>
+    <ul>
+      <li>发送邮件至 <a href="mailto:594134383@qq.com">594134383@qq.com</a>，邮件标题注明「涂鸦伴侣账号删除」；</li>
+      <li>在 <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">本仓库提交 Issue</a>，说明需要删除的账号。</li>
+    </ul>
+    <p>我们会在核实身份后尽快处理。账号删除后不可恢复。</p>
+
+    <h2>7. 数据安全</h2>
+    <p>我们采用 HTTPS 加密传输、密码哈希存储、接口鉴权等措施保护你的信息。但任何系统都无法保证绝对安全，请妥善保管账号密码。</p>
+
+    <h2>8. 儿童隐私</h2>
+    <p>本应用不面向 13 岁以下儿童提供服务，也不会故意收集儿童个人信息。如我们发现在未获监护人同意的情况下收集了儿童信息，会尽快删除。</p>
+
+    <h2>9. 政策更新</h2>
+    <p>如本政策发生变更，我们会在本页面更新并标注新的生效日期；重大变更会通过应用内提示等合理方式告知。继续使用本应用即表示你接受更新后的政策。</p>
+
+    <h2>10. 联系我们</h2>
+    <p>如对本政策有任何疑问或建议，请发送邮件至 <a href="mailto:594134383@qq.com">594134383@qq.com</a>，或访问 <a href="support.html">技术支持页面</a>。</p>
+  </section>
+
+  <hr class="divider">
+
+  <section id="en" lang="en">
+    <h2>1. Overview</h2>
+    <p>DoodleMate (the "App") is an app for couples and partners to send doodles to each other and display them through home screen widgets. The package name is <code>com.tuliang.tuyabanlv</code>. We take your privacy seriously. This policy explains what information we collect, how we use, store, and protect it. The App does not include advertising SDKs, third-party analytics, or behavioral tracking SDKs.</p>
+
+    <h2>2. Information We Collect</h2>
+    <div class="card">
+      We collect only the information necessary to provide the core features:
+      <ul>
+        <li><strong>Account information:</strong> the username or email address, nickname, and a password stored only as an irreversible hash (we cannot see your plaintext password);</li>
+        <li><strong>Pairing information:</strong> invite codes you generate or enter, and the pairing relationship between you and your partner;</li>
+        <li><strong>Drawing content:</strong> doodle images (PNG) you create and send in the App, as well as images you actively choose and crop to insert into the canvas, along with necessary metadata such as image dimensions and creation time. Drawings are stored on the developer's server and can only be accessed by you and your paired partner through authenticated APIs;</li>
+        <li><strong>Sign-in token:</strong> a credential stored locally on your device after sign-in to keep you logged in; it is cleared when you sign out;</li>
+        <li><strong>Home screen widget data:</strong> to display drawings sent by your partner on the home screen widget, the App and widget call the sync API to obtain pairing status and drawing images. Images are cached locally on your device or in the shared App Group container;</li>
+        <li><strong>Access logs:</strong> to keep the service secure and stable, the server may record necessary access logs (such as IP address, request time, request path, and User-Agent). These logs are used only for security and troubleshooting, never for advertising or profiling.</li>
+      </ul>
+    </div>
+
+    <h2>3. Permissions</h2>
+    <ul>
+      <li><strong>Network:</strong> used for sign-in, pairing, drawing upload/download, and widget sync;</li>
+      <li><strong>Photos / photo library:</strong> used only when you tap "Insert Image" to choose a picture. We do not scan or bulk-upload your photo library;</li>
+      <li><strong>Boot completed (Android):</strong> used to restore periodic home screen widget refresh after the device restarts (about once every 15 minutes);</li>
+      <li>All permissions are used solely to provide the core features of the App.</li>
+    </ul>
+
+    <h2>4. How We Use and Share Information</h2>
+    <p>We use the information above only as necessary to provide account registration and sign-in, pairing, drawing upload and sync, home screen widget display, and service security. Your drawings are visible only to you and your paired partner. We do not sell, rent, or disclose your personal information to any third party, except as required by law or as necessary to protect the security of the service.</p>
+
+    <h2>5. Storage and Retention</h2>
+    <p>Account information and drawings are stored on the developer's cloud server and transmitted over HTTPS. They are retained while you use the service until you delete your account or request deletion. Local caches, sign-in tokens, and widget data are stored on your device and are cleared from the device when you sign out or uninstall the App.</p>
+
+    <h2>6. Account and Data Deletion</h2>
+    <p>You can sign out at any time in Settings. To delete your account and all server-side data (account information, pairing relationship, and drawing files), please submit a deletion request through either method below:</p>
+    <ul>
+      <li>Email <a href="mailto:594134383@qq.com">594134383@qq.com</a> with the subject "DoodleMate Account Deletion";</li>
+      <li>Open an <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">issue in this repository</a> and include the account to delete.</li>
+    </ul>
+    <p>We will process your request as soon as possible after verifying your identity. Deleted accounts cannot be recovered.</p>
+
+    <h2>7. Data Security</h2>
+    <p>We protect your information with HTTPS encryption, hashed password storage, and API authentication. However, no system can guarantee absolute security. Please keep your account password safe.</p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>The App is not intended for children under 13, and we do not knowingly collect personal information from children. If we discover that we have collected information from a child without guardian consent, we will delete it as soon as possible.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>If this policy changes, we will update this page and post a new effective date. For material changes, we will notify you through reasonable means such as in-app notices. Continuing to use the App means you accept the updated policy.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have any questions or suggestions about this policy, please email <a href="mailto:594134383@qq.com">594134383@qq.com</a> or visit the <a href="support.html">Support page</a>.</p>
+  </section>
+
+  <footer>DoodleMate · 涂鸦伴侣 © 2026 · <a href="terms.html">Terms of Service / 用户协议</a> · <a href="support.html">Support / 支持</a></footer>
+</div>
+</body>
+</html>

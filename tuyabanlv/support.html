@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>涂鸦伴侣 DoodleMate - 技术支持 / Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    background: #f5f5f7; color: #1d1d1f; line-height: 1.7; padding: 2rem 1rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f5f5f7; }
+    .card { background: #1c1c1e !important; }
+    h2 { border-color: #38383a !important; }
+    a { color: #64d2ff !important; }
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.7rem; margin-bottom: .3rem; }
+  .sub { opacity: .6; margin-bottom: 1.8rem; font-size: .95rem; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 1.4rem 1.5rem;
+    margin-bottom: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  h2 { font-size: 1.1rem; margin-bottom: .8rem; padding-bottom: .5rem;
+       border-bottom: 1px solid #e5e5ea; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .6rem; }
+  a { color: #0071e3; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .lang { opacity: .55; font-size: .85rem; margin-top: .3rem; }
+  footer { text-align: center; opacity: .45; font-size: .8rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>涂鸦伴侣 DoodleMate</h1>
+  <p class="sub">技术支持、数据删除与常见问题 · Support &amp; Data Deletion &amp; FAQ</p>
+
+  <div class="card">
+    <h2 id="deletion">🗂️ 账号删除 / Account Deletion</h2>
+    <p>
+      如需删除你的涂鸦伴侣服务端账号及关联数据（账号信息、配对关系、画作文件），请发送邮件至
+      <a href="mailto:594134383@qq.com">594134383@qq.com</a>，邮件标题填写「涂鸦伴侣账号删除」，并在正文中提供需要删除的账号。<br>
+      <span class="lang">To delete your DoodleMate account and associated server data (account info, pairing relationship, and drawing files), email <a href="mailto:594134383@qq.com">594134383@qq.com</a> with subject "DoodleMate Account Deletion" and include the account in the body.</span>
+    </p>
+    <p>
+      你也可以在 <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交删除请求。<br>
+      <span class="lang">You may also open a deletion request in <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">GitHub Issues</a>.</span>
+    </p>
+    <p>
+      在应用内「设置 → 退出登录」只会清除本机登录状态与本地缓存；卸载应用会清除本地缓存和桌面小组件数据。<br>
+      <span class="lang">Signing out from "Settings → Sign Out" only clears the sign-in state and local cache on this device. Uninstalling the App removes local caches and widget data.</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>📮 联系我们 / Contact</h2>
+    <p>
+      邮箱：<a href="mailto:594134383@qq.com">594134383@qq.com</a><br>
+      GitHub：<a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">github.com/lexluthors/app-policies/issues</a><br>
+      隐私政策：<a href="index.html">Privacy Policy / 隐私政策</a><br>
+      用户协议：<a href="terms.html">Terms of Service / 用户协议</a>
+    </p>
+    <p class="lang">For support, email us or open an issue on GitHub. Include your device model and OS version when possible.</p>
+  </div>
+
+  <div class="card">
+    <h2>❓ 常见问题 / FAQ</h2>
+    <ul>
+      <li><b>桌面小组件为什么没有显示画作？</b> 小组件只显示「对方发给你的画」，需要先和另一半完成配对；点小组件右上角刷新按钮可立即拉取最新一张。<br>
+          <span class="lang">The widget only shows drawings sent by your partner. Complete pairing first, then tap the refresh button in the widget's top-right corner to fetch the latest drawing.</span></li>
+      <li><b>为什么我自己画的画没有出现在我自己的桌面？</b> 按设计，自己画的画只会出现在对方桌面；你自己的桌面只显示对方发来的画。<br>
+          <span class="lang">By design, drawings you create appear only on your partner's home screen. Your own home screen shows only drawings sent by your partner.</span></li>
+      <li><b>画作会上传到哪里？</b> 画作会上传到本应用的开发者服务器，仅用于在你和另一半之间同步，仅你们双方可通过鉴权访问。<br>
+          <span class="lang">Drawings are uploaded to the developer's server solely for syncing between you and your partner, and are accessible only to the two of you via authenticated APIs.</span></li>
+      <li><b>如何切换语言？</b> 在登录页右上角或「设置 → 语言」中切换“跟随系统 / 简体中文 / English”。<br>
+          <span class="lang">Switch languages from the top-right corner of the sign-in page or "Settings → Language" (Follow System / 简体中文 / English).</span></li>
+    </ul>
+  </div>
+
+  <footer>DoodleMate © 2026 · <a href="index.html">Privacy Policy / 隐私政策</a></footer>
+</div>
+</body>
+</html>

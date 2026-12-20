@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>私人衣橱 Private Wardrobe - 技术支持 / Support</title>
+<meta name="description" content="私人衣橱 Private Wardrobe 技术支持、账号注销与常见问题。 Support, account deletion, and FAQ for Private Wardrobe.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    background: #f5f5f7; color: #1d1d1f; line-height: 1.7; padding: 2rem 1rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f5f5f7; }
+    .card { background: #1c1c1e !important; }
+    h2 { border-color: #38383a !important; }
+    a { color: #64d2ff !important; }
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.7rem; margin-bottom: .3rem; }
+  .sub { opacity: .6; margin-bottom: 1.8rem; font-size: .95rem; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 1.4rem 1.5rem;
+    margin-bottom: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  h2 { font-size: 1.1rem; margin-bottom: .8rem; padding-bottom: .5rem;
+       border-bottom: 1px solid #e5e5ea; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .6rem; }
+  a { color: #0071e3; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .lang { opacity: .55; font-size: .85rem; margin-top: .3rem; display: block; }
+  footer { text-align: center; opacity: .45; font-size: .8rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>私人衣橱 Private Wardrobe</h1>
+  <p class="sub">技术支持、账号注销与常见问题 · Support, Account Deletion &amp; FAQ</p>
+
+  <div class="card">
+    <h2 id="deletion">账号注销 / Account Deletion</h2>
+    <p>
+      你可以在 App 内「我的 → 注销账号」输入确认文字「注销账号」（英文界面为「DELETE」）后直接删除账号及关联数据（账号信息、衣物图片、标签、搭配记录、穿着记录、日历计划和个人偏好）。注销立即生效且无法恢复。<br>
+      <span class="lang">You can delete your account and associated data (account info, clothing images, tags, outfit records, wear records, calendar plans, and preferences) directly in the App via "Profile → Delete account" by typing the confirmation text ("DELETE" in English, "注销账号" in Chinese). Deletion takes effect immediately and cannot be undone.</span>
+    </p>
+    <p>
+      如果无法登录 App，也可以发送邮件至 <a href="mailto:594134383@qq.com">594134383@qq.com</a>，邮件标题填写「私人衣橱账号删除」，并在正文中提供注册邮箱。<br>
+      <span class="lang">If you cannot sign in, email <a href="mailto:594134383@qq.com">594134383@qq.com</a> with subject "Private Wardrobe Account Deletion" and include your registered email address.</span>
+    </p>
+    <p>
+      你也可以在 <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交删除请求。详见<a href="delete-account.html">账号注销说明</a>。<br>
+      <span class="lang">You may also open a deletion request in <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">GitHub Issues</a>. See the <a href="delete-account.html">Account Deletion page</a> for details.</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>联系我们 / Contact</h2>
+    <p>
+      邮箱：<a href="mailto:594134383@qq.com">594134383@qq.com</a><br>
+      GitHub：<a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">github.com/lexluthors/app-policies/issues</a><br>
+      隐私政策：<a href="index.html">Privacy Policy / 隐私政策</a><br>
+      用户协议：<a href="terms.html">Terms of Service / 用户协议</a><br>
+      账号注销：<a href="delete-account.html">Account Deletion / 账号注销</a>
+    </p>
+    <p class="lang">For support, email us or open an issue on GitHub. Include your device model and OS version when possible.</p>
+  </div>
+
+  <div class="card">
+    <h2>常见问题 / FAQ</h2>
+    <ul>
+      <li><b>如何批量添加衣物？</b> 在衣橱页点击「添加衣物 → 从相册选择（最多 5 张）」，可一次选择最多 5 张图片，应用会依次抠图识别并自动入库，重复图片会自动跳过。<br>
+          <span class="lang">How do I add clothing in batches? On the Wardrobe page, tap "Add clothing → Photo library (up to 5)" to select up to 5 images at once. The App processes and saves them one by one, and automatically skips duplicates.</span></li>
+      <li><b>穿搭日历在哪里？</b> 在首页右上角或「我的 → 穿搭日历」进入，日历会按月显示每天的穿搭计划及对应的搭配编号，点击日期即可查看、删除或安排穿搭。<br>
+          <span class="lang">Where is the outfit calendar? Open it from the top-right corner of the Home page or "Profile → Outfit calendar". It shows monthly plans and outfit numbers on each day; tap a date to view, delete, or plan an outfit.</span></li>
+      <li><b>衣物图片会上传到哪里？</b> 衣物图片会压缩后上传到开发者服务器和七牛云私有存储，并用于抠图和衣物识别；仅你本人登录后可通过鉴权访问。<br>
+          <span class="lang">Where are clothing images uploaded? Images are compressed and uploaded to the developer's server and Qiniu Cloud private storage for background removal and recognition. Only you can access them after signing in.</span></li>
+      <li><b>为什么定位权限是可选的？</b> 定位仅用于获取当地天气和穿搭建议。你可以拒绝定位，手动搜索城市或输入温度。<br>
+          <span class="lang">Why is location permission optional? Location is used only for local weather and outfit suggestions. You can deny it and search for a city or enter a temperature manually.</span></li>
+      <li><b>如何切换语言？</b> 应用跟随系统语言，在简体中文和 English 系统下自动显示对应语言。<br>
+          <span class="lang">How do I change the language? The App follows your system language and displays Simplified Chinese or English automatically.</span></li>
+    </ul>
+  </div>
+
+  <footer>Private Wardrobe · 私人衣橱 © 2026 · <a href="index.html">Privacy Policy / 隐私政策</a></footer>
+</div>
+</body>
+</html>

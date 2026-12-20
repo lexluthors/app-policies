@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>私人衣橱 Private Wardrobe 账号注销 / Account Deletion</title>
-  <meta name="description" content="私人衣橱 Private Wardrobe 账号注销说明：如何在应用内输入确认文字注销账号并删除全部相关数据。 Account deletion instructions for Private Wardrobe.">
+  <title>私人衣橱 FitClos 账号注销 / Account Deletion</title>
+  <meta name="description" content="私人衣橱 FitClos 账号注销说明：如何在应用内输入确认文字注销账号并删除全部相关数据。 Account deletion instructions for FitClos.">
   <style>
     :root {
       --bg: #ffffff;
@@ -54,12 +54,17 @@
     .divider { border: 0; border-top: 2px solid var(--border); margin: 56px 0; }
     strong { color: var(--accent); }
     a { color: var(--accent); }
+    .btn {
+      display: inline-block; margin: 10px 0 4px; padding: 10px 18px;
+      background: var(--accent); color: #fff !important; border-radius: 10px;
+      font-weight: 700; text-decoration: none;
+    }
     footer { color: var(--muted); font-size: .85rem; margin-top: 56px; text-align: center; }
   </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>私人衣橱 Private Wardrobe 账号注销说明</h1>
+  <h1>私人衣橱 FitClos 账号注销说明</h1>
   <p class="meta">生效日期 / Effective Date：2026 年 12 月 20 日</p>
 
   <nav class="lang-nav">
@@ -74,7 +79,7 @@
     <h2>1. 在应用内直接注销</h2>
     <div class="card">
       <ol>
-        <li>打开「私人衣橱 Private Wardrobe」并登录需要注销的账号；</li>
+        <li>打开「私人衣橱 FitClos」并登录需要注销的账号；</li>
         <li>进入底部导航的「我的」页面；</li>
         <li>点击「注销账号」；</li>
         <li>阅读注销提示，在输入框中输入确认文字「<strong>注销账号</strong>」；</li>
@@ -94,18 +99,29 @@
     </ul>
     <p><strong>注销立即生效且不可恢复</strong>，请提前保存需要保留的内容。注销后无法使用原账号登录或恢复数据。</p>
 
-    <h2>3. 无法登录时的删除请求</h2>
-    <p>如果你无法登录应用，可以通过以下任一方式联系我们删除账号及数据：</p>
+    <h2>3. 注销后保留的数据及保留期限</h2>
     <ul>
-      <li>发送邮件至 <a href="mailto:techhub@yeah.net">techhub@yeah.net</a>，邮件标题注明「私人衣橱账号删除」，并在正文中提供注册邮箱；</li>
+      <li><strong>服务器访问与安全日志</strong>（如 IP 地址、访问时间、请求路径、设备或浏览器标识）：仅用于安全审计和故障排查，自产生之日起保留不超过 30 天，到期后自动删除或匿名化处理；</li>
+      <li><strong>数据库备份</strong>：如存在定期备份，你的注销数据会在备份轮换周期内被覆盖删除，最长不超过 30 天；</li>
+      <li><strong>匿名化或汇总统计数据</strong>（无法识别到个人身份）：可长期保留，仅用于服务稳定性统计与功能改进；</li>
+      <li><strong>法律法规要求必须保留的记录</strong>：仅在法定留存期限内保留，与你的账号做隔离处理，不用于其他用途。</li>
+    </ul>
+    <p>除上述情形外，我们不会在账号注销后继续保留你的个人信息。</p>
+
+    <h2>4. 无法登录时的删除请求</h2>
+    <p>如果你无法登录应用，可以通过以下任一方式联系我们删除账号及数据，我们会在核实身份后尽快处理，通常在 <strong>15 个工作日</strong>内完成：</p>
+    <ul>
+      <li>发送邮件至 <a href="mailto:techhub@yeah.net">techhub@yeah.net</a>，邮件标题注明「FitClos 账号删除请求」，并在正文中提供注册邮箱；</li>
       <li>在 <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交删除请求，并提供注册邮箱。</li>
     </ul>
-    <p>我们会在核实身份后尽快处理，通常不超过 15 个工作日。</p>
+    <p>
+      <a class="btn" href="mailto:techhub@yeah.net?subject=FitClos%20%E8%B4%A6%E5%8F%B7%E5%88%A0%E9%99%A4%E8%AF%B7%E6%B1%82%20%2F%20Account%20Deletion%20Request&body=%E8%AF%B7%E5%88%A0%E9%99%A4%E6%88%91%E7%9A%84%20FitClos%20%E8%B4%A6%E5%8F%B7%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%95%B0%E6%8D%AE%E3%80%82%0A%E6%B3%A8%E5%86%8C%E9%82%AE%E7%AE%B1%20%2F%20Registered%20email%EF%BC%9A">一键发送删除请求邮件 / Send Deletion Request Email</a>
+    </p>
 
-    <h2>4. 退出登录与卸载说明</h2>
+    <h2>5. 退出登录与卸载说明</h2>
     <p>在应用内「我的 → 退出登录」只会清除本机登录状态和本地缓存，不会删除服务器上的账号与衣物数据；卸载应用会清除设备本地缓存，但服务器数据仍需通过上述注销方式删除。</p>
 
-    <h2>5. 联系我们</h2>
+    <h2>6. 联系我们</h2>
     <p>如对账号注销或数据删除有任何疑问，请发送邮件至 <a href="mailto:techhub@yeah.net">techhub@yeah.net</a>。</p>
   </section>
 
@@ -115,7 +131,7 @@
     <h2>1. Delete Your Account in the App</h2>
     <div class="card">
       <ol>
-        <li>Open Private Wardrobe and sign in to the account you want to delete;</li>
+        <li>Open FitClos and sign in to the account you want to delete;</li>
         <li>Go to the "Profile" tab in the bottom navigation;</li>
         <li>Tap "Delete account";</li>
         <li>Read the warning and type the confirmation text "<strong>DELETE</strong>" in the input field;</li>
@@ -135,22 +151,33 @@
     </ul>
     <p><strong>Deletion takes effect immediately and cannot be undone.</strong> Please save anything you want to keep beforehand. You will not be able to sign in with or recover the deleted account.</p>
 
-    <h2>3. Deletion Request If You Cannot Sign In</h2>
-    <p>If you cannot sign in to the App, you may contact us to delete your account and data through either method below:</p>
+    <h2>3. Data Retained After Deletion and Retention Periods</h2>
     <ul>
-      <li>Email <a href="mailto:techhub@yeah.net">techhub@yeah.net</a> with the subject "Private Wardrobe Account Deletion" and include your registered email address;</li>
+      <li><strong>Server access and security logs</strong> (such as IP address, access time, request path, and device or browser identifiers): used only for security auditing and troubleshooting, retained for no more than 30 days from creation, then automatically deleted or anonymized;</li>
+      <li><strong>Database backups</strong>: if periodic backups exist, deleted data is overwritten within the backup rotation cycle, no later than 30 days;</li>
+      <li><strong>Anonymized or aggregated statistics</strong> (which cannot identify you): may be retained for service reliability and feature improvement;</li>
+      <li><strong>Records required by law</strong>: retained only for the statutory retention period, isolated from your account, and not used for other purposes.</li>
+    </ul>
+    <p>Except as described above, we do not retain your personal information after account deletion.</p>
+
+    <h2>4. Deletion Request If You Cannot Sign In</h2>
+    <p>If you cannot sign in to the App, you may contact us to delete your account and data through either method below. We will verify your identity and process your request as soon as possible, usually within <strong>15 business days</strong>:</p>
+    <ul>
+      <li>Email <a href="mailto:techhub@yeah.net">techhub@yeah.net</a> with the subject "FitClos Account Deletion Request" and include your registered email address;</li>
       <li>Open a deletion request in <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">GitHub Issues</a> and include your registered email address.</li>
     </ul>
-    <p>We will process your request as soon as possible after verifying your identity, usually within 15 business days.</p>
+    <p>
+      <a class="btn" href="mailto:techhub@yeah.net?subject=FitClos%20%E8%B4%A6%E5%8F%B7%E5%88%A0%E9%99%A4%E8%AF%B7%E6%B1%82%20%2F%20Account%20Deletion%20Request&body=%E8%AF%B7%E5%88%A0%E9%99%A4%E6%88%91%E7%9A%84%20FitClos%20%E8%B4%A6%E5%8F%B7%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%95%B0%E6%8D%AE%E3%80%82%0A%E6%B3%A8%E5%86%8C%E9%82%AE%E7%AE%B1%20%2F%20Registered%20email%EF%BC%9A">一键发送删除请求邮件 / Send Deletion Request Email</a>
+    </p>
 
-    <h2>4. Signing Out and Uninstalling</h2>
+    <h2>5. Signing Out and Uninstalling</h2>
     <p>Signing out via "Profile → Sign out" only clears the sign-in state and local cache on this device; it does not delete your account or clothing data on the server. Uninstalling the App clears local cache on the device, but server data must still be deleted using the methods above.</p>
 
-    <h2>5. Contact Us</h2>
+    <h2>6. Contact Us</h2>
     <p>If you have any questions about account deletion or data removal, please email <a href="mailto:techhub@yeah.net">techhub@yeah.net</a>.</p>
   </section>
 
-  <footer>Private Wardrobe · 私人衣橱 © 2026 · <a href="index.html">Privacy Policy / 隐私政策</a> · <a href="terms.html">Terms of Service / 用户协议</a> · <a href="support.html">Support / 支持</a></footer>
+  <footer>FitClos · 私人衣橱 © 2026 · <a href="index.html">Privacy Policy / 隐私政策</a> · <a href="terms.html">Terms of Service / 用户协议</a> · <a href="support.html">Support / 支持</a></footer>
 </div>
 </body>
 </html>

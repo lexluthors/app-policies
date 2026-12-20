@@ -1,0 +1,50 @@
+{
+  "slug": "myapp",
+  "appNameZh": "我的应用",
+  "appNameEn": "MyApp",
+  "developer": "开发者名称",
+  "accent": "#5b6cff",
+  "accentDark": "#8b9bff",
+  "effectiveDate": "2026 年 12 月 20 日",
+  "supportEmail": "594134383@qq.com",
+  "inAppStepsZh": [
+    "打开「我的应用」并登录需要注销的账号；",
+    "进入「设置 → 账号与安全」；",
+    "点击「删除账号」，按提示输入确认文字；",
+    "确认后立即删除账号及全部相关数据，操作不可恢复。"
+  ],
+  "inAppStepsEn": [
+    "Open MyApp and sign in to the account you want to delete;",
+    "Go to \"Settings → Account & Security\";",
+    "Tap \"Delete Account\" and type the confirmation text as prompted;",
+    "Confirm. The account and all related data are deleted immediately and cannot be recovered."
+  ],
+  "deletedDataZh": [
+    "账号信息：邮箱地址、昵称、密码哈希及登录令牌；",
+    "应用内产生的全部内容数据；",
+    "上传或生成的图片、文件及其云端存储副本；",
+    "使用记录与个人偏好设置；",
+    "设备本地的登录状态与缓存数据。"
+  ],
+  "deletedDataEn": [
+    "Account information: email address, display name, password hash, and sign-in tokens;",
+    "All content data created in the App;",
+    "Uploaded or generated images and files, including copies in cloud storage;",
+    "Usage records and personal preferences;",
+    "Local sign-in state and cached data on your device."
+  ],
+  "retainedDataZh": [
+    "服务器访问与安全日志（如 IP 地址、访问时间、请求路径、设备或浏览器标识）：仅用于安全审计和故障排查，自产生之日起保留不超过 30 天，到期后自动删除或匿名化处理；",
+    "数据库备份：如存在定期备份，您的注销数据会在备份轮换周期内被覆盖删除，最长不超过 30 天；",
+    "匿名化或汇总统计数据（无法识别到个人身份）：可长期保留，仅用于服务稳定性统计与功能改进；",
+    "法律法规要求必须保留的记录：仅在法定留存期限内保留，与您的账号做隔离处理，不用于其他用途。"
+  ],
+  "retainedDataEn": [
+    "Server access and security logs (such as IP address, access time, request path, and device or browser identifiers): used only for security auditing and troubleshooting, retained for no more than 30 days from creation, then automatically deleted or anonymized;",
+    "Database backups: if periodic backups exist, deleted data is overwritten within the backup rotation cycle, no later than 30 days;",
+    "Anonymized or aggregated statistics (which cannot identify you): may be retained for service reliability and feature improvement;",
+    "Records required by law: retained only for the statutory retention period, isolated from your account, and not used for other purposes."
+  ],
+  "extraNoteZh": "",
+  "extraNoteEn": ""
+}

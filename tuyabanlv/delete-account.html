@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!--
+  通用账号删除说明页模板（符合 Google Play 账号删除链接要求）。
+  使用方法：复制 _template/delete-account.config.example.json 为你的应用配置，
+  填写应用名称、开发者名称、应用内删除步骤、删除/保留的数据类型与保留期限，
+  然后执行：node _scripts/generate-delete-account.mjs <配置文件.json>
+  生成结果会写入 <slug>/delete-account.html，并可直接作为 Google Play 的「账号删除网址」。
+-->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>涂鸦伴侣 DooPal 账号删除 / Account Deletion</title>
+  <meta name="description" content="涂鸦伴侣 DooPal（开发者：DooPal）账号与数据删除说明：如何通过应用内或网页链接要求删除账号及相关数据，以及删除和保留的数据类型与期限。Account deletion instructions for DooPal by DooPal.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1e;
+      --muted: #6b6b74;
+      --accent: #f06a8a;
+      --card: #f5f6f8;
+      --border: #e4e5e9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0e10;
+        --text: #e8e8ec;
+        --muted: #9a9aa4;
+        --accent: #ff8fab;
+        --card: #1a1a1d;
+        --border: #2a2a2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+    h1 { font-size: 1.75rem; margin: 0 0 4px; }
+    h2 { font-size: 1.15rem; margin: 36px 0 10px; }
+    .meta { color: var(--muted); font-size: .9rem; margin-bottom: 32px; }
+    .lang-nav {
+      display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px;
+      position: sticky; top: 0; background: var(--bg); padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .lang-nav a {
+      color: var(--accent); text-decoration: none; font-weight: 600; font-size: .95rem;
+      padding: 4px 14px; border: 1px solid var(--border); border-radius: 999px;
+    }
+    ul, ol { padding-left: 1.3em; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin: 14px 0;
+    }
+    .divider { border: 0; border-top: 2px solid var(--border); margin: 56px 0; }
+    strong { color: var(--accent); }
+    a { color: var(--accent); }
+    .btn {
+      display: inline-block; margin: 10px 0 4px; padding: 10px 18px;
+      background: var(--accent); color: #fff !important; border-radius: 10px;
+      font-weight: 700; text-decoration: none;
+    }
+    footer { color: var(--muted); font-size: .85rem; margin-top: 56px; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>涂鸦伴侣 DooPal 账号删除说明</h1>
+  <p class="meta">开发者 / Developer：DooPal · 生效日期 / Effective Date：2026 年 12 月 20 日</p>
+
+  <nav class="lang-nav">
+    <a href="#zh">中文</a>
+    <a href="#en">English</a>
+    <a href="index.html">隐私政策 / Privacy</a>
+    <a href="terms.html">用户协议 / Terms</a>
+    <a href="support.html">支持 / Support</a>
+  </nav>
+
+  <section id="zh">
+    <h2>1. 如何要求删除账号及相关数据</h2>
+    <div class="card">
+      <p><strong>方式一：在应用内直接删除（推荐，立即生效）</strong></p>
+      <ol>
+      <li>打开「涂鸦伴侣 DooPal」并完成账号登录或配对；</li>
+      <li>进入「设置 → 注销账号」；</li>
+      <li>按页面提示确认注销，系统会立即删除账号及关联数据；</li>
+      <li>注销后配对关系自动解除，另一半会自动解除绑定，操作不可恢复。</li>
+      </ol>
+      <p><strong>方式二：通过本网页链接提交删除请求</strong></p>
+      <ol>
+        <li>发送邮件至 <a href="mailto:techhub@yeah.net">techhub@yeah.net</a>，邮件标题注明「涂鸦伴侣 账号删除请求」，并在正文中提供注册邮箱或账号信息；</li>
+        <li>也可以在 <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交删除请求，并提供注册邮箱或账号信息。</li>
+      </ol>
+      <p>我们会在核实身份后尽快处理，通常在 <strong>15 个工作日</strong>内完成。</p>
+      <p>
+        <a class="btn" href="mailto:techhub@yeah.net?subject=%E6%B6%82%E9%B8%A6%E4%BC%B4%E4%BE%A3%20%E8%B4%A6%E5%8F%B7%E5%88%A0%E9%99%A4%E8%AF%B7%E6%B1%82%20%2F%20Account%20Deletion%20Request&body=%E8%AF%B7%E5%88%A0%E9%99%A4%E6%88%91%E7%9A%84%20%E6%B6%82%E9%B8%A6%E4%BC%B4%E4%BE%A3%20%E8%B4%A6%E5%8F%B7%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%95%B0%E6%8D%AE%E3%80%82%0A%E6%B3%A8%E5%86%8C%E9%82%AE%E7%AE%B1%20%2F%20Registered%20email%EF%BC%9A%0A%0APlease%20delete%20my%20DooPal%20account%20and%20related%20data.%0ARegistered%20email%3A">一键发送删除请求邮件 / Send Deletion Request Email</a>
+      </p>
+    </div>
+
+    <h2>2. 注销后将删除的数据类型</h2>
+    <ul>
+      <li>账号信息、设备标识与登录状态；</li>
+      <li>伴侣配对关系与绑定信息；</li>
+      <li>你绘制、发送和接收的画作记录及画作图片文件（包括云端存储中的文件）；</li>
+      <li>个人设置与应用内缓存数据。</li>
+    </ul>
+    <p><strong>注销立即生效且不可恢复</strong>，请提前保存需要保留的内容。注销后无法使用原账号登录或恢复数据。</p>
+
+    <h2>3. 注销后保留的数据类型及保留期限</h2>
+    <ul>
+      <li>服务器访问与安全日志（如 IP 地址、访问时间、请求路径、设备标识）：仅用于安全审计和故障排查，自产生之日起保留不超过 30 天，到期后自动删除或匿名化处理；</li>
+      <li>数据库备份：如存在定期备份，您的注销数据会在备份轮换周期内被覆盖删除，最长不超过 30 天；</li>
+      <li>匿名化或汇总统计数据（无法识别到个人身份）：可长期保留，仅用于服务稳定性统计与功能改进；</li>
+      <li>法律法规要求必须保留的记录：仅在法定留存期限内保留，与您的账号做隔离处理，不用于其他用途。</li>
+    </ul>
+    <p>除上述情形外，我们不会在账号注销后继续保留你的个人信息。</p>
+
+
+    <h2>4. 退出登录与卸载说明</h2>
+    <p>退出登录只会清除本机登录状态和本地缓存，不会删除服务器上的账号与数据；卸载应用会清除设备本地缓存，但服务器数据仍需通过上述删除方式处理。</p>
+
+    <h2>5. 联系我们</h2>
+    <p>如对账号注销或数据删除有任何疑问，请发送邮件至 <a href="mailto:techhub@yeah.net">techhub@yeah.net</a>。</p>
+  </section>
+
+  <hr class="divider">
+
+  <section id="en" lang="en">
+    <h2>1. How to Request Account and Data Deletion</h2>
+    <div class="card">
+      <p><strong>Option 1: Delete in the App (recommended, immediate)</strong></p>
+      <ol>
+      <li>Open DooPal and sign in or complete pairing;</li>
+      <li>Go to &quot;Settings → Delete Account&quot;;</li>
+      <li>Confirm deletion as prompted. The account and associated data are deleted immediately;</li>
+      <li>Pairing is removed automatically and your partner is unpaired. Deletion cannot be undone.</li>
+      </ol>
+      <p><strong>Option 2: Submit a deletion request through this web page</strong></p>
+      <ol>
+        <li>Email <a href="mailto:techhub@yeah.net">techhub@yeah.net</a> with the subject "DooPal Account Deletion Request" and include your registered email address or account information;</li>
+        <li>You may also open a deletion request in <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">GitHub Issues</a> and include your registered email address or account information.</li>
+      </ol>
+      <p>We will verify your identity and process your request as soon as possible, usually within <strong>15 business days</strong>.</p>
+      <p>
+        <a class="btn" href="mailto:techhub@yeah.net?subject=%E6%B6%82%E9%B8%A6%E4%BC%B4%E4%BE%A3%20%E8%B4%A6%E5%8F%B7%E5%88%A0%E9%99%A4%E8%AF%B7%E6%B1%82%20%2F%20Account%20Deletion%20Request&body=%E8%AF%B7%E5%88%A0%E9%99%A4%E6%88%91%E7%9A%84%20%E6%B6%82%E9%B8%A6%E4%BC%B4%E4%BE%A3%20%E8%B4%A6%E5%8F%B7%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%95%B0%E6%8D%AE%E3%80%82%0A%E6%B3%A8%E5%86%8C%E9%82%AE%E7%AE%B1%20%2F%20Registered%20email%EF%BC%9A%0A%0APlease%20delete%20my%20DooPal%20account%20and%20related%20data.%0ARegistered%20email%3A">Send Deletion Request Email</a>
+      </p>
+    </div>
+
+    <h2>2. Data Deleted Upon Account Deletion</h2>
+    <ul>
+      <li>Account information, device identifier, and sign-in state;</li>
+      <li>Partner pairing and binding information;</li>
+      <li>Drawings you created, sent, or received, including drawing image files in cloud storage;</li>
+      <li>Personal settings and in-app cached data.</li>
+    </ul>
+    <p><strong>Deletion takes effect immediately and cannot be undone.</strong> Please save anything you want to keep beforehand. You will not be able to sign in with or recover the deleted account.</p>
+
+    <h2>3. Data Retained After Deletion and Retention Periods</h2>
+    <ul>
+      <li>Server access and security logs (such as IP address, access time, request path, and device identifiers): used only for security auditing and troubleshooting, retained for no more than 30 days from creation, then automatically deleted or anonymized;</li>
+      <li>Database backups: if periodic backups exist, deleted data is overwritten within the backup rotation cycle, no later than 30 days;</li>
+      <li>Anonymized or aggregated statistics (which cannot identify you): may be retained for service reliability and feature improvement;</li>
+      <li>Records required by law: retained only for the statutory retention period, isolated from your account, and not used for other purposes.</li>
+    </ul>
+    <p>Except as described above, we do not retain your personal information after account deletion.</p>
+
+
+    <h2>4. Signing Out and Uninstalling</h2>
+    <p>Signing out only clears the sign-in state and local cache on this device; it does not delete your account or server data. Uninstalling the App clears local cache on the device, but server data must still be deleted using the methods above.</p>
+
+    <h2>5. Contact Us</h2>
+    <p>If you have any questions about account deletion or data removal, please email <a href="mailto:techhub@yeah.net">techhub@yeah.net</a>.</p>
+  </section>
+
+  <footer>DooPal · 涂鸦伴侣 © 2026 · <a href="index.html">Privacy Policy / 隐私政策</a> · <a href="terms.html">Terms of Service / 用户协议</a> · <a href="support.html">Support / 支持</a></footer>
+</div>
+</body>
+</html>

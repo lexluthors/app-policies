@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>闪记 FlashNote 隐私政策 / Privacy Policy</title>
+  <meta name="description" content="闪记 FlashNote 隐私政策：说明账号、笔记同步、语音转文字、AI 整理与提醒相关信息的收集、使用与保护方式。 Privacy Policy for FlashNote.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1e;
+      --muted: #6b6b74;
+      --accent: #5b6cff;
+      --card: #f5f6f8;
+      --border: #e4e5e9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0e10;
+        --text: #e8e8ec;
+        --muted: #9a9aa4;
+        --accent: #8b9bff;
+        --card: #1a1a1d;
+        --border: #2a2a2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+    h1 { font-size: 1.75rem; margin: 0 0 4px; }
+    .meta { color: var(--muted); font-size: .9rem; margin-bottom: 32px; }
+    .lang-nav {
+      display: flex; gap: 12px; margin-bottom: 36px; flex-wrap: wrap;
+      position: sticky; top: 0; background: var(--bg); padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .lang-nav a {
+      color: var(--accent); text-decoration: none; font-weight: 600; font-size: .95rem;
+      padding: 4px 14px; border: 1px solid var(--border); border-radius: 999px;
+    }
+    h2 { font-size: 1.15rem; margin: 36px 0 10px; }
+    h3 { font-size: 1rem; margin: 20px 0 6px; }
+    ul { padding-left: 1.3em; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin: 14px 0;
+    }
+    .divider { border: 0; border-top: 2px solid var(--border); margin: 56px 0; }
+    strong { color: var(--accent); }
+    a { color: var(--accent); }
+    code { font-size: .92em; }
+    footer { color: var(--muted); font-size: .85rem; margin-top: 56px; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>闪记 FlashNote 隐私政策</h1>
+  <p class="meta">生效日期 / Effective Date：2026 年 12 月 20 日</p>
+
+  <nav class="lang-nav">
+    <a href="#zh">中文</a>
+    <a href="#en">English</a>
+    <a href="terms.html">用户协议 / Terms</a>
+    <a href="support.html">支持 / Support</a>
+    <a href="delete-account.html">删除账号 / Delete Account</a>
+  </nav>
+
+  <section id="zh">
+    <h2>1. 概述</h2>
+    <p>「闪记 FlashNote」（下称「本应用」）是一款以本地优先、云端同步为特色的笔记与待办应用，应用包名为 <code>com.tuliangxyz.flashnote</code>。本应用提供笔记/待办记录、云同步、语音转文字、AI 整理待办、AI 周总结以及提醒通知等功能。</p>
+    <p>我们非常重视你的隐私。本政策说明我们如何收集、使用、存储、共享和保护你的信息。本应用不包含广告 SDK、第三方统计 SDK 或行为分析 SDK，也不会为了广告或用户画像目的追踪你。</p>
+
+    <h2>2. 我们收集与处理的信息</h2>
+    <div class="card">
+      我们仅处理为提供核心功能所必需的信息：
+      <ul>
+        <li><strong>账号信息：</strong>你使用邮箱和密码注册/登录时提供的邮箱地址、昵称（未填写时为默认昵称）、用户 ID，以及经不可逆哈希（bcrypt）处理的密码（我们无法看到明文密码）。登录成功后，访问令牌与刷新令牌会保存在设备本地，用于保持登录状态。</li>
+        <li><strong>笔记与待办内容：</strong>你创建或编辑的笔记/待办的标题、正文、类型（笔记/待办）、完成状态、提醒时间、四象限归类、创建/更新时间、同步版本号等。为实现跨设备云同步，这些内容会通过 HTTPS 传输并存储在开发者服务器上。</li>
+        <li><strong>AI 周总结：</strong>当你使用「AI 周总结」时，该周笔记的标题和内容会发送到开发者服务器，用于生成并缓存周总结；总结结果会保存在服务器上以便再次查看。</li>
+        <li><strong>AI 整理输入文本：</strong>当你使用「AI 智能解析 / AI 整理待办」时，你输入或语音转写得到的文本会发送到开发者服务器，由服务端调用第三方大模型生成结构化的待办/笔记条目。服务端会短暂缓存请求结果用于防止重复提交（约 5 分钟），并统计每日使用次数。</li>
+        <li><strong>实时语音输入：</strong>当你使用长按/下滑语音速记时，应用会使用麦克风采集语音并在本地检测人声，将音频流发送至语音识别服务转写为文字。默认使用开发者自建的语音识别服务（通过 <code>wss://www.imagexyz.top/vt/stream</code> 中转至处理机）；如你在「设置 → 语音识别服务」中切换为「专线 2」，音频将直接发送至火山引擎实时语音识别服务。实时语音仅用于生成文字，应用不会将其保存为录音文件。</li>
+        <li><strong>录音文件转写：</strong>当你使用锁定录音（最长约 1 分钟）并在结束后自动转写时，应用会在设备本地生成临时音频文件（m4a），并将其上传至开发者服务器或经阿里云中转 / 七牛云对象存储转发给语音识别处理机（FunASR）进行转写。服务端会保存转写文本、文件名、文件大小、MD5、时长、任务状态，以及与该设备匿名标识对应的哈希值。临时音频仅用于完成本次转写，任务完成或取消后会被清理；若因异常未及时清理，你可以联系我们申请删除。</li>
+        <li><strong>本地录音记录：</strong>如果转写失败且你选择「保存文件」，录音文件和识别记录会保存在你的设备本地（应用文档目录与本地 SQLite 数据库），不会主动上传云端；只有在你主动点击「重试转写」时才会再次上传用于转写。你可以随时在「录音记录」中删除它们。</li>
+        <li><strong>匿名设备标识：</strong>为使用录音转写通道，应用会在本地随机生成一个设备密钥（16 字节随机数的十六进制字符串）并保存在本机；服务端仅保存该密钥的 SHA-256 哈希，用于匿名登录、限制单设备并发任务数和关联转写任务。该标识不是硬件设备标识，不包含 IMEI、Android ID、MAC 地址、IDFA 等信息。</li>
+        <li><strong>本地设置与数据：</strong>主题模式、语言、默认创建待办、自动跳转、语音识别服务选择等偏好设置，以及本地 SQLite 中的笔记和录音记录，均保存在你的设备本地。</li>
+        <li><strong>日历与提醒：</strong>当你为待办开启提醒或「加入系统日历」时，应用会在获得授权后读取/写入你的系统日历以创建或更新提醒事件，并在本地安排通知。日历数据仅在你的设备上处理，不会上传到我们的服务器。</li>
+        <li><strong>剪贴板与系统分享：</strong>仅在你主动点击「复制」或「分享」时，应用会将对应文本写入系统剪贴板或调起系统分享面板，由你选择目标应用。</li>
+        <li><strong>访问日志：</strong>为保障服务安全与稳定，服务器可能记录必要的访问日志（如 IP 地址、请求时间、请求路径、User-Agent、错误信息），仅用于安全防护、故障排查与服务稳定性维护，不用于广告或用户画像。</li>
+      </ul>
+    </div>
+    <p>我们不会收集你的精确位置、通讯录、相册/照片、相机、短信、通话记录、已安装应用列表或广告标识符。</p>
+
+    <h2>3. 系统权限说明</h2>
+    <ul>
+      <li><strong>麦克风：</strong>用于语音速记、实时转写和录音文件转写；未录音时不会持续占用麦克风。</li>
+      <li><strong>通知：</strong>用于发送待办提醒、周规划提醒等本地通知（Android 13+ 需通知权限）。</li>
+      <li><strong>日历（读取/写入）：</strong>仅在你开启「加入系统日历」时用于在系统日历中创建或管理待办提醒事件。</li>
+      <li><strong>开机启动（Android）：</strong>用于设备重启后重新调度已设置的本地待办提醒通知。</li>
+      <li><strong>网络：</strong>用于登录、云同步、语音识别与 AI 功能。</li>
+      <li>上述权限均可在系统设置中随时关闭；关闭后仅影响对应功能，不影响其他功能的使用。</li>
+    </ul>
+
+    <h2>4. 信息的使用与共享</h2>
+    <p>我们仅在以下目的范围内使用上述信息：账号注册与登录、笔记/待办云同步、语音转文字、AI 整理与周总结、待办提醒与日历事件、服务安全保障与故障排查、响应你的支持与删除请求。</p>
+    <p>为提供上述功能，我们会在必要范围内委托以下第三方服务处理相关数据，并要求其仅用于向我们提供服务：</p>
+    <ul>
+      <li><strong>火山引擎（火山方舟大模型、实时语音识别 2.0）：</strong>用于 AI 待办结构化处理；当你选择「专线 2」时，也用于实时语音识别。</li>
+      <li><strong>小米 MiMo 大模型服务：</strong>用于生成 AI 周总结。</li>
+      <li><strong>阿里云：</strong>用于录音文件转写时的小文件中转存储。</li>
+      <li><strong>七牛云：</strong>用于录音文件转写时的对象存储中转。</li>
+      <li><strong>Apple App Store / Google Play：</strong>当你通过应用商店下载或更新本应用时，应用商店可能依据其自身隐私政策独立收集下载、崩溃或设备相关信息，我们不控制该等处理。</li>
+    </ul>
+    <p>除法律法规要求、司法机关或行政机关依法要求，或为保护服务安全与用户权益所必需外，我们不会向任何第三方出售、出租或披露你的个人信息。我们不会将你的笔记、语音内容或个人信息用于广告投放。</p>
+
+    <h2>5. 数据存储与保留</h2>
+    <p>账号信息、笔记与待办内容、AI 周总结存储在位于中国境内的开发者服务器及上述第三方服务提供商的服务器上，并通过 HTTPS/TLS 加密传输（语音流使用 WSS 加密）。如果你从中国大陆以外地区使用本应用，你的信息可能会被传输至中国境内存储和处理。</p>
+    <p>账号信息、笔记与待办内容、AI 周总结会在你使用服务期间保留，直至你删除账号或申请删除；删除账号后，服务端会在同一事务中删除你的账号、笔记、周总结与登录令牌。匿名语音转写任务记录（与匿名设备哈希关联）会为提供转写服务和保障安全而保留，你可以通过下方联系方式申请删除。服务器访问日志仅在实现安全与排查目的所需的最短期限内保留。设备本地的数据会在你退出登录、清除应用数据或卸载应用时删除。</p>
+    <p>请注意：在应用内「退出登录」会清除本机登录状态以及本机 SQLite 中的本地笔记缓存；云端数据仍会保留，重新登录后可重新同步。卸载应用会删除本机数据，但不会自动删除云端账号与数据，如需删除请按下方方式操作。</p>
+
+    <h2>6. 账号与数据删除</h2>
+    <p>你可以随时在应用内「设置 → 账号与安全 → 删除账号」中，按提示输入确认文字后直接删除账号。删除操作会立即生效，服务端将删除你的账号信息、全部笔记/待办、AI 周总结与登录令牌，本机登录状态和本地数据也会被清除，且无法恢复。</p>
+    <p>你也可以通过以下任一方式提出删除请求（包括删除与匿名设备标识关联的语音转写记录）：</p>
+    <ul>
+      <li>发送邮件至 <a href="mailto:594134383@qq.com">594134383@qq.com</a>，邮件标题注明「闪记账号删除」；</li>
+      <li>在 <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">本仓库提交 Issue</a>，说明需要删除的账号；</li>
+      <li>查看专门的<a href="delete-account.html">账号删除说明页</a>。</li>
+    </ul>
+    <p>我们会在核实身份后尽快处理。账号删除后不可恢复。</p>
+
+    <h2>7. 数据安全</h2>
+    <p>我们采用 HTTPS/TLS 加密传输、密码哈希存储、JWT 鉴权与请求签名校验等措施保护你的信息。但任何系统都无法保证绝对安全，请妥善保管账号密码，并避免在笔记或 AI 输入中填写身份证号、银行卡号、密码等高敏感信息。</p>
+
+    <h2>8. 儿童隐私</h2>
+    <p>本应用不面向 13 岁以下儿童提供服务，也不会故意收集儿童个人信息。如我们发现在未获监护人同意的情况下收集了儿童信息，会尽快删除。</p>
+
+    <h2>9. 政策更新</h2>
+    <p>如本政策发生变更，我们会在本页面更新并标注新的生效日期；重大变更会通过应用内提示等合理方式告知。继续使用本应用即表示你接受更新后的政策。</p>
+
+    <h2>10. 联系我们</h2>
+    <p>如对本政策有任何疑问、建议或删除请求，请发送邮件至 <a href="mailto:594134383@qq.com">594134383@qq.com</a>，或访问 <a href="support.html">技术支持页面</a>。</p>
+  </section>
+
+  <hr class="divider">
+
+  <section id="en" lang="en">
+    <h2>1. Overview</h2>
+    <p>FlashNote (the "App") is a local-first note-taking and to-do app with cloud sync, offering notes and to-dos, cloud sync, voice-to-text, AI-assisted task organization, AI weekly summaries, and reminders. The package / bundle identifier is <code>com.tuliangxyz.flashnote</code>.</p>
+    <p>We take your privacy seriously. This policy explains what information we collect, how we use, store, share, and protect it. The App does not include advertising SDKs, third-party analytics SDKs, or behavioral tracking SDKs, and we do not track you for advertising or profiling purposes.</p>
+
+    <h2>2. Information We Collect and Process</h2>
+    <div class="card">
+      We process only the information necessary to provide the core features:
+      <ul>
+        <li><strong>Account information:</strong> the email address, nickname (a default nickname if you do not set one), and user ID you provide when registering or signing in with email and password, and your password stored only as an irreversible bcrypt hash (we cannot see your plaintext password). After sign-in, access and refresh tokens are stored locally on your device to keep you signed in.</li>
+        <li><strong>Notes and to-dos:</strong> the title, content, type (note or to-do), completion status, reminder time, quadrant classification, creation/update timestamps, and sync version of notes and to-dos you create or edit. To provide cross-device cloud sync, this content is transmitted over HTTPS and stored on the developer's server.</li>
+        <li><strong>AI weekly summary:</strong> when you use "AI Weekly Summary", the titles and contents of that week's notes are sent to the developer's server to generate and cache the summary; the summary is stored on the server so it can be viewed again.</li>
+        <li><strong>AI input text:</strong> when you use "AI Smart Parse / AI Organize", the text you type or obtain from speech transcription is sent to the developer's server, where a third-party large language model generates structured to-do/note items. The server briefly caches results to prevent duplicate submissions (about 5 minutes) and counts daily usage.</li>
+        <li><strong>Real-time voice input:</strong> when you use press-and-hold or slide-down voice capture, the App uses the microphone, detects speech locally, and streams audio to a speech recognition service for transcription. By default this is the developer's self-hosted recognition service (relayed through <code>wss://www.imagexyz.top/vt/stream</code> to a processing machine); if you switch to "Line 2" in Settings → Speech Recognition Service, audio is sent directly to Volcengine Realtime ASR. Real-time voice is used only to produce text and is not saved by the App as a recording.</li>
+        <li><strong>Recording file transcription:</strong> when you use locked recording (up to about 1 minute) and automatic transcription, the App creates a temporary audio file (m4a) on your device and uploads it to the developer's server or relays it through Aliyun / Qiniu object storage to a speech recognition worker (FunASR). The server stores the transcript, file name, file size, MD5, duration, task status, and a hash associated with an anonymous device identifier. The temporary audio is used only to complete that transcription and is cleaned up after the task finishes or is cancelled; if cleanup is delayed due to an error, you may contact us to request deletion.</li>
+        <li><strong>Local recordings:</strong> if transcription fails and you choose "Save File", the recording and its transcript record are saved locally on your device (app documents directory and local SQLite database) and are not proactively uploaded; they are uploaded again only when you tap "Retry Transcription". You can delete them at any time in "Recordings".</li>
+        <li><strong>Anonymous device identifier:</strong> to use the recording transcription channel, the App generates a random device key locally (a hex string from 16 random bytes) and stores it on your device; the server stores only its SHA-256 hash to support anonymous login, limit concurrent tasks per device, and associate transcription tasks. This is not a hardware identifier and does not include IMEI, Android ID, MAC address, IDFA, or similar identifiers.</li>
+        <li><strong>Local settings and data:</strong> preferences such as theme mode, language, default create as to-do, auto-navigation, and speech recognition service selection, as well as local notes and recordings in SQLite, are stored on your device.</li>
+        <li><strong>Calendar and reminders:</strong> when you enable a reminder or "Add to System Calendar" for a to-do, the App reads/writes your system calendar after authorization to create or update reminder events and schedules notifications locally. Calendar data is processed only on your device and is not uploaded to our server.</li>
+        <li><strong>Clipboard and system sharing:</strong> only when you tap "Copy" or "Share", the App writes the relevant text to the system clipboard or opens the system share sheet, and you choose the target app.</li>
+        <li><strong>Access logs:</strong> to keep the service secure and stable, the server may record necessary access logs (such as IP address, request time, request path, User-Agent, and error information). These logs are used only for security, troubleshooting, and service stability, never for advertising or profiling.</li>
+      </ul>
+    </div>
+    <p>We do not collect your precise location, contacts, photos/photo library, camera data, SMS, call logs, installed app list, or advertising identifier.</p>
+
+    <h2>3. System Permissions</h2>
+    <ul>
+      <li><strong>Microphone:</strong> used for voice capture, real-time transcription, and recording file transcription; the microphone is not continuously used when you are not recording.</li>
+      <li><strong>Notifications:</strong> used for local to-do reminders and weekly planning reminders (Android 13+ requires notification permission).</li>
+      <li><strong>Calendar (read/write):</strong> used only when you enable "Add to System Calendar" to create or manage to-do reminder events in your system calendar.</li>
+      <li><strong>Boot completed (Android):</strong> used to reschedule local to-do reminder notifications after the device restarts.</li>
+      <li><strong>Network:</strong> used for sign-in, cloud sync, speech recognition, and AI features.</li>
+      <li>You can revoke any of these permissions at any time in system settings; revoking affects only the corresponding feature.</li>
+    </ul>
+
+    <h2>4. How We Use and Share Information</h2>
+    <p>We use the information above only for: account registration and sign-in, notes/to-dos cloud sync, speech-to-text, AI organization and weekly summaries, to-do reminders and calendar events, service security and troubleshooting, and responding to your support and deletion requests.</p>
+    <p>To provide these features, we engage the following third-party services to process relevant data as necessary, and require them to use it only to provide services to us:</p>
+    <ul>
+      <li><strong>Volcengine (Volcengine Ark LLM, Realtime Speech Recognition 2.0):</strong> used for AI to-do structuring; also used for real-time speech recognition when you select "Line 2".</li>
+      <li><strong>Xiaomi MiMo LLM service:</strong> used to generate AI weekly summaries.</li>
+      <li><strong>Alibaba Cloud:</strong> used for temporary relay storage of small audio files during recording transcription.</li>
+      <li><strong>Qiniu Cloud:</strong> used for object storage relay during recording transcription.</li>
+      <li><strong>Apple App Store / Google Play:</strong> when you download or update the App through an app store, the store may independently collect download, crash, or device-related information under its own privacy policy; we do not control that processing.</li>
+    </ul>
+    <p>We do not sell, rent, or disclose your personal information to any third party, except as required by laws and regulations, by judicial or administrative authorities, or as necessary to protect service security and user rights. We do not use your notes, voice content, or personal information for advertising.</p>
+
+    <h2>5. Storage and Retention</h2>
+    <p>Account information, notes and to-dos, and AI weekly summaries are stored on the developer's servers located in China and on the servers of the third-party providers above, and are transmitted over HTTPS/TLS (voice streams use encrypted WSS). If you use the App from outside mainland China, your information may be transferred to and processed in China.</p>
+    <p>Account information, notes and to-dos, and AI weekly summaries are retained while you use the service until you delete your account or request deletion. Upon account deletion, the server deletes your account, notes, weekly summaries, and tokens in the same transaction. Anonymous transcription task records (associated with an anonymous device hash) are retained to provide the transcription service and maintain security; you may request their deletion using the contact details below. Server access logs are retained only for the shortest period necessary for security and troubleshooting. Local device data is deleted when you sign out, clear app data, or uninstall the App.</p>
+    <p>Note: signing out in the App clears the sign-in state on this device and the local SQLite note cache on this device; cloud data remains and can be synced again after signing back in. Uninstalling the App deletes local data but does not automatically delete your cloud account and data; please use the methods below to delete them.</p>
+
+    <h2>6. Account and Data Deletion</h2>
+    <p>You can delete your account at any time in the App under "Settings → Account &amp; Security → Delete Account" by typing the confirmation text. Deletion takes effect immediately: the server deletes your account information, all notes/to-dos, AI weekly summaries, and tokens, and the local sign-in state and local data are cleared. It cannot be recovered.</p>
+    <p>You may also submit a deletion request (including deletion of transcription records associated with your anonymous device identifier) through any of the following:</p>
+    <ul>
+      <li>Email <a href="mailto:594134383@qq.com">594134383@qq.com</a> with the subject "FlashNote Account Deletion";</li>
+      <li>Open an <a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">issue in this repository</a> and include the account to delete;</li>
+      <li>Visit the dedicated <a href="delete-account.html">Account Deletion page</a>.</li>
+    </ul>
+    <p>We will process your request as soon as possible after verifying your identity. Deleted accounts cannot be recovered.</p>
+
+    <h2>7. Data Security</h2>
+    <p>We protect your information with HTTPS/TLS encryption, hashed password storage, JWT authentication, and request signature verification. However, no system can guarantee absolute security. Please keep your account password safe and avoid entering highly sensitive information such as ID numbers, bank card numbers, or passwords in notes or AI inputs.</p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>The App is not intended for children under 13, and we do not knowingly collect personal information from children. If we discover that we have collected information from a child without guardian consent, we will delete it as soon as possible.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>If this policy changes, we will update this page and post a new effective date. For material changes, we will notify you through reasonable means such as in-app notices. Continuing to use the App means you accept the updated policy.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have any questions or suggestions about this policy, or wish to request deletion, please email <a href="mailto:594134383@qq.com">594134383@qq.com</a> or visit the <a href="support.html">Support page</a>.</p>
+  </section>
+
+  <footer>FlashNote · 闪记 © 2026 · <a href="terms.html">Terms of Service / 用户协议</a> · <a href="support.html">Support / 支持</a> · <a href="delete-account.html">Delete Account / 删除账号</a></footer>
+</div>
+</body>
+</html>

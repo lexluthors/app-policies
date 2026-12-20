@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>闪记 FlashNote - 技术支持 / Support</title>
+<meta name="description" content="闪记 FlashNote 技术支持、账号删除与常见问题。 Support, account deletion, and FAQ for FlashNote.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    background: #f5f5f7; color: #1d1d1f; line-height: 1.7; padding: 2rem 1rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f5f5f7; }
+    .card { background: #1c1c1e !important; }
+    h2 { border-color: #38383a !important; }
+    a { color: #64d2ff !important; }
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.7rem; margin-bottom: .3rem; }
+  .sub { opacity: .6; margin-bottom: 1.8rem; font-size: .95rem; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 1.4rem 1.5rem;
+    margin-bottom: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  h2 { font-size: 1.1rem; margin-bottom: .8rem; padding-bottom: .5rem;
+       border-bottom: 1px solid #e5e5ea; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .6rem; }
+  a { color: #0071e3; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .lang { opacity: .55; font-size: .85rem; margin-top: .3rem; display: block; }
+  footer { text-align: center; opacity: .45; font-size: .8rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>闪记 FlashNote</h1>
+  <p class="sub">技术支持、账号删除与常见问题 · Support &amp; Account Deletion &amp; FAQ</p>
+
+  <div class="card">
+    <h2>📮 联系我们 / Contact</h2>
+    <p>
+      邮箱：<a href="mailto:594134383@qq.com">594134383@qq.com</a><br>
+      GitHub：<a href="https://github.com/lexluthors/app-policies/issues" target="_blank" rel="noopener">github.com/lexluthors/app-policies/issues</a><br>
+      隐私政策：<a href="index.html">Privacy Policy / 隐私政策</a><br>
+      用户协议：<a href="terms.html">Terms of Service / 用户协议</a>
+    </p>
+    <p class="lang">For support, email us or open an issue on GitHub. Please include your device model, OS version, and app version when possible.</p>
+  </div>
+
+  <div class="card">
+    <h2 id="deletion">🗂️ 账号删除 / Account Deletion</h2>
+    <p>
+      你可以在应用内「设置 → 账号与安全 → 删除账号」中按提示确认后直接删除账号。删除会立即清除你的账号、全部笔记/待办、AI 周总结与登录令牌，且无法恢复。<br>
+      <span class="lang">You can delete your account in the App under "Settings → Account &amp; Security → Delete Account" and confirm as prompted. Deletion immediately removes your account, all notes/to-dos, AI weekly summaries, and tokens, and cannot be recovered.</span>
+    </p>
+    <p>
+      也可以发送邮件至 <a href="mailto:594134383@qq.com">594134383@qq.com</a>，邮件标题填写「闪记账号删除」，或查看<a href="delete-account.html">账号删除说明页</a>。<br>
+      <span class="lang">You may also email <a href="mailto:594134383@qq.com">594134383@qq.com</a> with the subject "FlashNote Account Deletion", or visit the <a href="delete-account.html">Account Deletion page</a>.</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>❓ 常见问题 / FAQ</h2>
+    <ul>
+      <li><b>笔记和待办会同步到云端吗？</b> 会。登录后笔记与待办会同步到开发者服务器，用于跨设备恢复；本地同时保留 SQLite 副本，支持离线使用。<br>
+          <span class="lang">Yes. After signing in, notes and to-dos sync to the developer's server for cross-device access, while a local SQLite copy supports offline use.</span></li>
+      <li><b>语音会上传吗？</b> 实时语音会流式发送到语音识别服务转成文字，不会保存为录音；锁定录音的文件会上传用于转写，完成后清理临时音频。转写失败的录音只有在你选择「保存文件」时才会保存在本机。<br>
+          <span class="lang">Real-time voice is streamed to a speech recognition service to produce text and is not saved as a recording. Locked recordings are uploaded for transcription and temporary audio is cleaned up afterward. Failed recordings are kept on your device only if you choose "Save File".</span></li>
+      <li><b>为什么需要麦克风、日历和通知权限？</b> 麦克风用于语音速记与转写；日历权限仅用于把待办提醒加入系统日历；通知权限用于本地待办提醒。均可在系统设置中随时关闭。<br>
+          <span class="lang">Microphone is used for voice capture and transcription; calendar permission is used only to add to-do reminders to your system calendar; notification permission is used for local to-do reminders. You can revoke them anytime in system settings.</span></li>
+      <li><b>AI 整理/周总结不准确怎么办？</b> AI 与语音识别结果可能存在误差，仅供参考，请自行核对。AI 功能受每日次数和第三方服务状态影响，暂时不可用时可稍后重试或手动编辑。<br>
+          <span class="lang">AI and speech recognition results may contain errors and are for reference only. AI features are subject to daily quotas and third-party service availability; retry later or edit manually if unavailable.</span></li>
+      <li><b>退出登录会删除我的笔记吗？</b> 退出登录会清除本机登录状态和本地笔记缓存，但云端数据仍保留；重新登录后可再次同步。卸载应用会删除本机数据，但不会自动删除云端账号。<br>
+          <span class="lang">Signing out clears the local sign-in state and local note cache, but cloud data remains and can be synced after signing in again. Uninstalling deletes local data but does not automatically delete your cloud account.</span></li>
+    </ul>
+  </div>
+
+  <footer>FlashNote · 闪记 © 2026 · <a href="index.html">Privacy Policy / 隐私政策</a> · <a href="terms.html">Terms / 用户协议</a></footer>
+</div>
+</body>
+</html>
